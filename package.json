@@ -1,6 +1,6 @@
 {
   "name": "discord-bot-typescript-template",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A template for discord bots written in typescript",
   "main": "./src/index.ts",
   "repository": "https://github.com/lunarwanderer13/discord-bot-typescript-template",
